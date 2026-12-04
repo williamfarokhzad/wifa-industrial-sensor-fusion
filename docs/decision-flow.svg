@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="355" viewBox="0 0 780 355" role="img" aria-labelledby="title description">
+  <title id="title">Two signals, one conservative decision</title>
+  <desc id="description">Camera and scale feed the same offline decision. Missing, uncertain, or disagreeing samples go to review. Two decisive agreeing signals return their shared verdict.</desc>
+  <rect x="1" y="1" width="778" height="353" rx="15" fill="#f3f6fa" stroke="#8594a6" />
+  <g font-family="system-ui, sans-serif" fill="#182739" text-anchor="middle">
+    <text x="390" y="38" font-size="24" font-weight="700">Two signals, one conservative decision</text>
+    <g fill="#e1edfc" stroke="#325889" stroke-width="2">
+      <rect x="116" y="66" width="220" height="48" rx="8"/>
+      <rect x="444" y="66" width="220" height="48" rx="8"/>
+    </g>
+    <g font-size="17">
+      <text x="226" y="96">Camera score</text>
+      <text x="554" y="96">Weight (g)</text>
+    </g>
+    <path d="M226 115v28h164m164-28v28H390v25" fill="none" stroke="#52617b" stroke-width="2"/>
+    <rect x="212" y="168" width="356" height="54" rx="9" fill="#fff" stroke="#52617b" stroke-width="2"/>
+    <text x="390" y="202" font-size="17">Both decisive and in agreement?</text>
+    <path d="M390 223v17H205v35m185-35h185v35" fill="none" stroke="#52617b" stroke-width="2"/>
+    <text x="253" y="260" font-size="14">No</text>
+    <text x="529" y="260" font-size="14">Yes</text>
+    <rect x="63" y="275" width="284" height="54" rx="9" fill="#fff1d6" stroke="#946018" stroke-width="2"/>
+    <text x="205" y="295" font-size="16" font-weight="700">Review</text>
+    <text x="205" y="315" font-size="13">Missing, uncertain, or disagreement</text>
+    <rect x="433" y="275" width="284" height="54" rx="9" fill="#dff2e7" stroke="#2b6b4c" stroke-width="2"/>
+    <text x="575" y="295" font-size="16" font-weight="700">Accept or reject</text>
+    <text x="575" y="315" font-size="13">Agreement can still be wrong</text>
+  </g>
+</svg>

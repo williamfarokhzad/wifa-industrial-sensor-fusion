@@ -1,0 +1,13 @@
+id,confidence,grams,truth
+clear-good,0.96,100,good
+clear-bad,0.04,92,bad
+camera-misses-light,0.91,94,bad
+weight-misses-mark,0.09,100,bad
+good-odd-pose,0.15,101,good
+good-border-weight,0.93,103,good
+camera-border,0.53,99,good
+no-camera,,100,good
+no-scale,0.12,,bad
+both-miss,0.89,101,bad
+good-exact-limits,0.8,98,good
+bad-exact-camera-limit,0.2,106,bad

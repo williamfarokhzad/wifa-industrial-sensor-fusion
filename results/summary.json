@@ -1,0 +1,26 @@
+{
+  "camera": {
+    "correct_accept": 3,
+    "correct_reject": 4,
+    "false_accept": 2,
+    "false_reject": 1,
+    "review": 2,
+    "cost": 25
+  },
+  "weight": {
+    "correct_accept": 5,
+    "correct_reject": 3,
+    "false_accept": 2,
+    "false_reject": 0,
+    "review": 2,
+    "cost": 22
+  },
+  "fused": {
+    "correct_accept": 2,
+    "correct_reject": 2,
+    "false_accept": 1,
+    "false_reject": 0,
+    "review": 7,
+    "cost": 17
+  }
+}

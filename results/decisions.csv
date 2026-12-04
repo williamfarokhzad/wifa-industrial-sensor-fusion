@@ -1,0 +1,13 @@
+id,truth,camera,weight,fused,reason
+clear-good,good,accept,accept,accept,agreement
+clear-bad,bad,reject,reject,reject,agreement
+camera-misses-light,bad,accept,reject,review,disagreement
+weight-misses-mark,bad,reject,accept,review,disagreement
+good-odd-pose,good,reject,accept,review,disagreement
+good-border-weight,good,accept,review,review,uncertain
+camera-border,good,review,accept,review,uncertain
+no-camera,good,review,accept,review,missing
+no-scale,bad,reject,review,review,missing
+both-miss,bad,accept,accept,accept,agreement
+good-exact-limits,good,accept,accept,accept,agreement
+bad-exact-camera-limit,bad,reject,reject,reject,agreement
